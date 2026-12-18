@@ -9,10 +9,10 @@ manejar productos, categorías, proveedores, pedidos, clientes y reseñas.
 
 ## Integrantes
 
-- 252039 Hector Javier Alonso Zaragoza
-- 252191 Freddy Ali Castro Roman
-- 252855 Katia Ximena Navarez Espinoza
-- 251622 Alejandro Rodriguez Lugo
+- Hector Javier Alonso Zaragoza
+- Freddy Ali Castro Roman
+- Katia Ximena Navarez Espinoza
+- Alejandro Rodriguez Lugo
 
 ## Qué necesitas
 
